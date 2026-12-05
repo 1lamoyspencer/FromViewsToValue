@@ -1,0 +1,3 @@
+# From Views to Value — Creator Studio
+Replace app.py, requirements.txt, packages.txt and .streamlit/config.toml in your Streamlit repository. Reboot the app. Local: pip install -r requirements.txt; streamlit run app.py. Tesseract must be installed for screenshot reading (packages.txt handles Community Cloud).
+Use demo mode to explore fictional data, or My Data to enter your own. Account and post records are analyzed separately. Select comparable platform, exposure type, reporting duration and dates. Forecasts are scenarios or linear extrapolations, not promises. Screenshot recognition is best effort; verify values. No AI service or original research data. Session storage only; download and restore JSON backups. CSV export is optional, never an input. No About section.
