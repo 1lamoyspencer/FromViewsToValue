@@ -1,3 +1,0 @@
-# From Views to Value
-Upload app.py, requirements.txt, packages.txt and .streamlit/config.toml to your existing GitHub repository. Reboot the Streamlit Community Cloud app. No API keys needed. Locally install dependencies and Tesseract, then run `streamlit run app.py`.
-Screenshot OCR runs on the app server; confirm all extracted values and reporting dates. Use one account per session. Data is session-only; download the summary before closing. No sample dataset is included. Matching periods are compared, not summed. Repeated updates for the same date, duration and exposure type replace earlier ones.
