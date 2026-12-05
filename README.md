@@ -1,0 +1,3 @@
+# From Views to Value — Lamoy Spencer
+Upload app.py and requirements.txt to your existing GitHub repository and reboot Streamlit Community Cloud. Locally: pip install -r requirements.txt; streamlit run app.py.
+Start with Add performance. Enter account totals or paste posts. The sources are separate to avoid double counting. No original research dataset or sample data is loaded. Missing metrics remain missing. Rates require complete inputs. Account periods are included only when fully inside the date filter. Export filtered CSV reports from analytics. Session-only storage; JSON backup is downloadable for reference (restore is not implemented). Recommendations are rule-based. Research findings are explained in Settings & research. Live browser testing is still required.
