@@ -1,3 +1,0 @@
-# From Views to Value
-Deploy on Streamlit Community Cloud using app.py as the main file. Upload app.py and requirements.txt to your existing GitHub repository. No CSV required.
-Quick overview accepts account totals; multiple posts accepts editable rows; single post is optional. Account totals and post totals are kept separate to avoid double counting. Settings includes optional JSON workspace backup; data is otherwise session-only. Recommendations are rule-based experiments, not guaranteed results. Compare posts at similar ages. Missing metrics are not zero. This version uses a new workspace schema; previous backups are not compatible.
