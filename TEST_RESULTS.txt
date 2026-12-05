@@ -1,0 +1,12 @@
+test_compare (test_dashboard.Tests.test_compare) ... ok
+test_demo (test_dashboard.Tests.test_demo) ... ok
+test_growth (test_dashboard.Tests.test_growth) ... ok
+test_invalid (test_dashboard.Tests.test_invalid) ... ok
+test_missing (test_dashboard.Tests.test_missing) ... ok
+test_recommend (test_dashboard.Tests.test_recommend) ... ok
+test_storage (test_dashboard.Tests.test_storage) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.018s
+
+OK

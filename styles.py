@@ -1,0 +1,3 @@
+CSS='''<style>
+.block-container{max-width:1250px;padding-top:2rem} [data-testid="stSidebar"]{background:#eee8fc} [data-testid="stSidebar"] *{color:#302050} [data-testid="stMetric"]{background:#f2ecff;border:1px solid #e3d9f8;border-radius:18px;padding:16px} [data-testid="stMetricValue"]{color:#5333a0} .hero{background:linear-gradient(120deg,#38236b,#8054d7);color:white;padding:clamp(24px,5vw,64px);border-radius:24px;margin-bottom:20px}.hero h1{color:white;font-size:clamp(30px,5vw,54px);line-height:1.1}.hero p{color:#f1eaff;font-size:19px}.stButton button{border-radius:12px}.stTabs [data-baseweb="tab"]{font-weight:600} @media(max-width:600px){.block-container{padding:1rem}.hero{padding:24px}}
+</style>'''
